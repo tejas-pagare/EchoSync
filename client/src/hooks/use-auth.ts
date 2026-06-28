@@ -138,7 +138,7 @@ export const useAuth = create<AuthState>()((set) => ({
 //       },
 //     }),
 //     {
-//       name: "whop:root",
+//       name: "echosync:root",
 //     }
 //   )
 // );
